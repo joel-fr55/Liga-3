@@ -1,0 +1,35 @@
+//liga3
+-crear la carpeta liga3 -bien
+-crear la class Liga3 -bien
+-crear las variables -bien
+-crear el metodo Organizar()- bien
+y tambiem completar el ciclo
+-crear el metodo Contar() -bien
+
+-crear el metodo Juego1(),Juego2(),Juego3()
+Juego4(),Juego5() -bien
+
+-crear el metodo Conteo1(),Conteo2(),
+Conteo3(),Conteo4(),Conteo5() -bien
+
+-crear el metodo Victoria() -bien
+-crear el metoro Reiniciar() -bien
+
+//acuerdate completarlo
+-crear el metodo Mostrar() -bien
+-crear el ciclo hasta 4-bien
+
+-crear el metodo Resultado -bien
+
+-crear el metodo MostrarResultado -bien
+
+
+-------------------------------- clase Organizar -------------------
+crear una clase para ordenar los equipio con escritura
+-crear la clase Organizar -bien
+-crear las variables -bien
+-crear el metodo Entrada() -bien
+-crear el metodo Mostrar() -bien
+
+//arreglar la variable victoria y carrera
+-poner los if en la clase program -bien
